@@ -1,0 +1,1 @@
+Ce TP a pour objectif de maîtriser la création complète d'un service web SOAP en Java en utilisant Jakarta XML Web Services, depuis la configuration Maven et la génération de structures de données via un fichier XSD, jusqu'à l'annotation du code, la publication du service et son test fonctionnel avec l'outil SOAPUI.
